@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.3.3
+
+- Update dev environment to Elixir 1.20 / Erlang 29 and fix deprecations - @tpitale
+
+## v2.3.2
+
+- Relax telemetry constraint to support ~> 0.4.2 or ~> 1.0 - @zven21
+- Consolidate @doc/@spec for enqueue/retry/delete - @chakeresa
+
 ## v2.3.1
 
 - Reuse Job.delete in Job.mark_successful - @tpitale
